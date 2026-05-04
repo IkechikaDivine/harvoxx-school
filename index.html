@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>School-Harvoxx-Project</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="asset/css/style.css" rel="stylesheet" />
+    <link
+      rel="shortcut icon"
+      href="asset/image/harvoxx-school-logo.png"
+      type="image/x-icon"
+    />
+
+    <link
+      rel="stylesheet"
+      href="asset/lib/fontawesome-free-7.2.0-web/css/all.min.css"
+    />
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const hamburger = document.getElementById("hamburger");
+        const navlinks = document.getElementById("navlinks");
+        const menuOverlay = document.getElementById("menuOverlay");
+
+        hamburger.addEventListener("click", function () {
+          hamburger.classList.toggle("active");
+          navlinks.classList.toggle("active");
+          if (menuOverlay) {
+            menuOverlay.classList.toggle("active");
+          }
+        });
+
+        // Close menu when overlay is clicked
+        if (menuOverlay) {
+          menuOverlay.addEventListener("click", function () {
+            hamburger.classList.remove("active");
+            navlinks.classList.remove("active");
+            menuOverlay.classList.remove("active");
+          });
+        }
+
+        // Close menu when a link is clicked
+        const links = navlinks.querySelectorAll("a");
+        links.forEach((link) => {
+          link.addEventListener("click", function () {
+            hamburger.classList.remove("active");
+            navlinks.classList.remove("active");
+            if (menuOverlay) {
+              menuOverlay.classList.remove("active");
+            }
+          });
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <img
+        src="asset/image/harvoxx-school-logo.png"
+        alt="school.harvoxx logo"
+      />
+      <nav class="navlinks" id="navlinks">
+        <li>
+          <!-- <svg
+              width="12"
+              height="12"
+              viewBox="0 0 12 12"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9.125 6.75H0V5.25H9.125L4.9375 1.0625L6 0L12 6L6 12L4.9375 10.9375L9.125 6.75Z"
+                fill="#31952E"
+              />
+            </svg> -->
+          <a href="#home"> Home</a>
+        </li>
+        <li><a href="#programs">DSP-300</a></li>
+        <li><a href="#programs">DSP-100</a></li>
+        <li><a href="#programs">Paid Training</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <section class="hero" id="home">
+      <div class="content">
+        <button class="header-btn-top">Empowering the next tech force</button>
+        <h1>Unlock Opportunities with Digital Skills</h1>
+        <p>
+          <b>Cultivating Tommorrow's Tech Innovators:</b> We empower you with
+          the skills you need to forge and nurture the career of your dreams.
+        </p>
+        <button class="header-btn-down">Explore programmes</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="why-havoxx">
+        <h2>Why Harvoxx School</h2>
+        <div class="why-contents">
+          <div class="wh-left">
+            <h3>
+              Where Aspirations Takes
+              <span style="color: #2d378e">Flight</span>. <br />
+              Unleash your potentials with our well designed learning
+              <span style="color: #e05476">experiences</span> in
+              <span style="color: #dea729">Harvoxx School.</span>
+            </h3>
+            <div class="list">
+              <div>
+                <h6>2000+</h6>
+                <p>Students</p>
+              </div>
+
+              <div>
+                <h6>15+</h6>
+                <p>Instructors</p>
+              </div>
+
+              <div>
+                <h6>10+</h6>
+                <p>Packages</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wh-right">
+            <div>
+              <div class="why-card" style="background-color: #fcfcfc">
+                <img src="asset/image/why-school-1.png" alt="" />
+                <h5>Physical Classes</h5>
+                <p>
+                  Engage in dynamic learning environments with our on-site
+                  classes, fostering collaboration and hands-on experience for
+                  an immersive educational journey.
+                </p>
+              </div>
+
+              <div class="why-card" style="background-color: #fbf6ef">
+                <img src="asset/image/why-school-2.png" alt="" />
+                <h5>Hands-on practical</h5>
+                <p>
+                  Experience learning through doing. Our hands-on approach
+                  ensures practical mastery, empowering you to confidently apply
+                  skills in real-world scenarios.
+                </p>
+              </div>
+            </div>
+
+            <div id="card-down">
+              <div class="why-card" style="background-color: #f7f7fe">
+                <img src="asset/image/why-school-3.png" alt="" />
+                <h5>Custom BootCamps</h5>
+                <p>
+                  Tailor your learning journey with personalized bootcamps,
+                  designed to meet your unique goals, offering flexibility and
+                  targeted skill development for accelerated growth.
+                </p>
+              </div>
+
+              <div class="why-card" style="background-color: #fff6fb">
+                <img src="asset/image/why-school-4.png" alt="" />
+                <h5>Community Support</h5>
+                <p>
+                  Join a thriving community of learners. Our support network
+                  ensures you're never alone, fostering collaboration,
+                  mentorship, and shared success within the Harvoxx School
+                  family.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools">
+      <h1>Tools We Train On</h1>
+      <div class="tools-icons">
+        <i class="fa-brands fa-html5"></i>
+        <i class="fa-brands fa-square-figma"></i>
+        <i class="fa-brands fa-css3-alt"></i>
+        <i class="fa-brands fa-python"></i>
+      </div>
+    </section>
+
+    <section class="yes" id="programs">
+      <div class="our-program">
+        <h2>Our Program</h2>
+        <p>We equip you with tech skills to forge the career of your dreams</p>
+
+        <div class="programs">
+          <div>
+            <img src="asset/image/our-program-1.png" alt="" />
+            <h3>Digital SkillUp Project-300(DSP-300)</h3>
+            <p>
+              It is a pioneering initiative under the stewardship of Harvoxx
+              Tech Hub, dedicated to empowering the youth of Rivers State,
+              Nigeria through comprehensive technology training.
+            </p>
+            <a href="">Learn More</a>
+          </div>
+
+          <div>
+            <img src="asset/image/our-program-2.png" alt="" />
+            <h3>Digital SkillUp Project-300(DSP-300)</h3>
+            <p>
+              It is a pioneering initiative under the stewardship of Harvoxx
+              Tech Hub, dedicated to empowering the youth of Rivers State,
+              Nigeria through comprehensive technology training.
+            </p>
+            <a href="">Learn More</a>
+          </div>
+
+          <div>
+            <img src="asset/image/our-program-3.png" alt="" />
+            <h3>Digital SkillUp Project-300(DSP-300)</h3>
+            <p>
+              It is a pioneering initiative under the stewardship of Harvoxx
+              Tech Hub, dedicated to empowering the youth of Rivers State,
+              Nigeria through comprehensive technology training.
+            </p>
+            <a href="">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="emerge">
+      <h1>Emerging Startups From Our Training</h1>
+      <div class="emerge-img">
+        <img src="asset/image/img-1.png" alt="" />
+        <img src="asset/image/img-2.png" alt="" />
+        <img src="asset/image/img-3.png" alt="" />
+        <img src="asset/image/img-4.png" alt="" />
+      </div>
+
+      <div class="emerge-img">
+        <img src="asset/image/img-5.png" alt="" />
+        <img src="asset/image/img-6.png" alt="" />
+        <img src="asset/image/img-7.png" alt="" />
+        <img src="asset/image/img-8.png" alt="" />
+      </div>
+    </section>
+
+    <section class="success-section">
+      <div class="success-container">
+        <!-- LEFT TEXT -->
+        <div class="success-text">
+          <h2>
+            Excellence is not just a claim; it's our students showcasing what
+            they've learned and conquered. Dive into their success stories!
+          </h2>
+
+          <p>Harvoxx School learners speak for themselves.</p>
+        </div>
+
+        <!-- RIGHT TESTIMONIAL -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            My training experience at Harvoxx was such an amazing one, I had the
+            opportunity to be tutored and held by hands by very experienced
+            hands on Product Design.
+          </p>
+
+          <img src="asset/image/mee.png" alt="student" />
+
+          <h3>Ikechika Divine</h3>
+
+          <span class="role">Product Designer</span>
+
+          <p class="phone">(08165258047)</p>
+        </div>
+      </div>
+
+      <!-- SCROLLER DOTS -->
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="active"></span>
+        <!-- THIS DOT POINTS TO YOUR IMAGE -->
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2 class="contact-title">Contact Us</h2>
+
+      <div class="contact-container">
+        <!-- LEFT FORM -->
+        <div class="contact-form">
+          <input type="text" placeholder="Full Name" />
+
+          <input type="email" placeholder="Email" />
+
+          <textarea placeholder="Message"></textarea>
+
+          <button>Send</button>
+        </div>
+
+        <!-- RIGHT INFO -->
+        <div class="contact-info">
+          <h3>Address</h3>
+          <p>
+            Elzazi complex, Opposite WesHarm petrol station along
+            gbalajam/Akpajo road, woji ( Odili Road, Port-Harcourt )
+          </p>
+
+          <h3>Email Us</h3>
+          <p>Hi@harvoxx.com</p>
+          <p>Partners@harvoxx.com</p>
+          <p>School@harvoxx.com</p>
+
+          <h3>Call Us</h3>
+          <p>+2349011684637</p>
+          <p>+2349065308024</p>
+          <p>+2349030643105</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-logo">
+        <img src="asset/image/harvoxx-school-logo.png" alt="" />
+      </div>
+
+      <div class="footer-programs">
+        <h3>Our Programs</h3>
+        <ul>
+          <li><a href="">DSP-300</a></li>
+          <li><a href="">DSP-100</a></li>
+          <li><a href="">Paid Training</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h3>Socilas</h3>
+        <ul>
+          <li><i class="fa-brands fa-facebook"></i> <a href="">Facebook</a></li>
+          <li><i class="fa-brands fa-linkedin"></i> <a href="">LinkedIn</a></li>
+          <li><i class="fa-brands fa-twitter"></i> <a href="">Twitter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-companies">
+        <h3>Companies</h3>
+        <ul>
+          <li><a href="">Harvoxx(Parent)</a></li>
+          <li><a href="">Build with Harvoxx</a></li>
+          <li><a href="">TechLauncher</a></li>
+          <li><a href="">Harvoxx Product School</a></li>
+          <li><a href="">Hackify</a></li>
+          <li><a href="">Harvoxx School</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
